@@ -1,0 +1,200 @@
+/* ====== ALAP: közös beállítások, amik minden témában élnek ====== */
+:root {
+  --radius: 1rem;
+}
+
+/* Konténer méret */
+.page-container { max-width: 1200px; }
+
+/* Kártya */
+.card-modern {
+  background: var(--surface-2);
+  border: 1px solid var(--line-soft);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+/* Navbar */
+.navbar-modern {
+  background: var(--surface-1);
+  border-bottom: 1px solid var(--line-soft);
+}
+.navbar-modern .nav-link {
+  border-radius: .6rem;
+  padding: .5rem .75rem;
+  font-weight: 500;
+}
+.navbar-modern .nav-link.active {
+  background: var(--nav-active-bg);
+  color: var(--nav-active-fg) !important;
+}
+
+/* Badge a táblákban */
+.badge-soft {
+  background: var(--badge-soft-bg);
+  border: 1px solid var(--badge-soft-br);
+  border-radius: .5rem;
+  padding: .35rem .5rem;
+  font-weight: 500;
+}
+
+/* Table (modern skin) */
+.table.table-modern {
+  --bs-table-bg: transparent;
+  --bs-table-hover-bg: var(--tbl-hover);
+  --bs-table-border-color: var(--line-soft);
+  color: var(--tbl-fg);
+  margin: 0;
+}
+.table-modern thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-2);
+  color: var(--text-soft);
+  font-weight: 600;
+  letter-spacing: .02em;
+  border-bottom: 1px solid var(--line-soft);
+  z-index: 1;
+}
+.table-modern tbody tr {
+  border-top: 1px solid var(--line-soft);
+  transition: background .15s ease, transform .05s ease;
+}
+.table-modern tbody tr:hover { background: var(--tbl-hover-strong); }
+
+/* Alacsony szintű sor kiemelés */
+.tr-low {
+  background: var(--row-low-bg);
+  border-left: 2px solid var(--row-low-border);
+}
+.tr-low:hover { background: var(--row-low-bg-hover); }
+
+/* “Pill” jelvény a százalékokhoz */
+.pill {
+  display: inline-block;
+  padding: .35rem .65rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .825rem;
+  line-height: 1;
+  background: var(--pill-bg);
+  color: var(--pill-fg);
+  border: 1px solid var(--line-soft);
+}
+.pill-na{
+  background: #444;      /* sötét háttér */
+  color: #fff !important; /* fehér betűszín */
+  border: 1px solid #666;
+  opacity: 0.8;
+}
+.pill-low { background: var(--pill-low-bg); color: var(--pill-low-fg); border-color: var(--pill-low-br); }
+.pill-ok  { background: var(--pill-ok-bg);  color: var(--pill-ok-fg); }
+
+/* Felső státusz sáv */
+.status-bar {
+  background: var(--surface-3);
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+}
+
+/* Gomb finomítás */
+.btn-soft {
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(0,0,0,.06));
+  border: 1px solid var(--line-soft);
+}
+.btn-soft:hover { filter: brightness(1.06); }
+
+/* Kisegítő */
+.filter-min { width: 110px; }
+.kv { color: var(--text-soft); font-size: .9rem; }
+
+/* ====== VILÁGOS TÉMA ====== */
+:root[data-bs-theme="light"] {
+  /* felületek */
+  --surface-1: #ffffff;
+  --surface-2: #ffffff;
+  --surface-3: #f7f7f9;
+
+  --line-soft: rgba(0,0,0,0.08);
+  --text-soft: rgba(0,0,0,0.65);
+
+  /* badge-ek, pill-ek */
+  --badge-soft-bg: #eef2ff;
+  --badge-soft-br: #e0e7ff;
+
+  --pill-bg: #eef1f6;
+  --pill-fg: #1f2937;
+
+  --pill-ok-bg: #e2e8f0;
+  --pill-ok-fg: #0f172a;
+
+  --pill-low-bg: rgba(201,64,64,.12);
+  --pill-low-fg: #6b1111;
+  --pill-low-br: rgba(201,64,64,.35);
+
+  /* táblázat */
+  --tbl-fg: #0f172a;
+  --tbl-hover: rgba(15,23,42,0.03);
+  --tbl-hover-strong: rgba(15,23,42,0.05);
+
+  /* “low row” */
+  --row-low-bg: rgba(255,197,143,.25);
+  --row-low-bg-hover: rgba(255,197,143,.35);
+  --row-low-border: #ff9b6b;
+
+  /* navbar active */
+  --nav-active-bg: #eef5ff;
+  --nav-active-fg: #0d6efd;
+
+  /* body */
+  
+}
+
+/* ====== SÖTÉT TÉMA ====== */
+:root[data-bs-theme="dark"] {
+  --surface-1: #161a1e;
+  --surface-2: #1d232a;
+  --surface-3: #222a33;
+
+  --line-soft: rgba(255,255,255,0.06);
+  --text-soft: rgba(255,255,255,0.7);
+
+  --badge-soft-bg: #273142;
+  --badge-soft-br: rgba(255,255,255,0.08);
+
+  --pill-bg: #2d3642;
+  --pill-fg: #d7dee7;
+
+  --pill-ok-bg: #546371;
+  --pill-ok-fg: #e8eff9;
+
+  --pill-low-bg: rgba(201,64,64,.20);
+  --pill-low-fg: #ffdede;
+  --pill-low-br: rgba(201,64,64,.55);
+
+  --tbl-fg: #e7edf6;
+  --tbl-hover: rgba(255,255,255,0.04);
+  --tbl-hover-strong: rgba(255,255,255,0.06);
+
+  --row-low-bg: linear-gradient(0deg, rgba(255,154,98,.10), rgba(255,154,98,.10));
+  --row-low-bg-hover: linear-gradient(0deg, rgba(255,154,98,.14), rgba(255,154,98,.14));
+  --row-low-border: #ff9b6b;
+
+  --nav-active-bg: rgba(13,110,253,.15);
+  --nav-active-fg: #e2eeff;
+}
+
+.filter-bar .form-label { 
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+  
+
+.filter-bar .form-text { 
+  margin-top: .25rem; 
+}
+  
+
+  @media (max-width: 768px) {
+    .filter-bar .col-auto { width: 100%; }
+    .filter-bar .col-md-5, .filter-bar .col-lg-6 { width: 100%; }
+  }
